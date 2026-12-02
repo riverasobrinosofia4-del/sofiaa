@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tabla>
+    <fila id="1">
+        <fecha>41934</fecha>
+        <producto>Pdto001</producto>
+        <unidades>1</unidades>
+        <comprador>Pepe</comprador>
+        <importe>5,50</importe>
+    </fila>
+    <fila id="2">
+        <fecha>41934</fecha>
+        <producto>Pdto002</producto>
+        <unidades>2</unidades>
+        <comprador>sofia</comprador>
+        <importe>10,00</importe>    
+    </fila>
+    <fila>
+        <fecha>41934</fecha>
+        <producto>Pdto003</producto>    
+        <unidades>3</unidades>
+        <comprador>ana</comprador> 
+        <importe>15,00</importe>
+    </fila>
+    <fila>
+        <fecha>41934</fecha>
+        <producto>Pdto004</producto>    
+        <unidades>4</unidades>
+        <comprador>maria</comprador> 
+        <importe>20,00</importe>
+    </fila>
+</tabla>

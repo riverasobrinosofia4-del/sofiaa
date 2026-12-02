@@ -1,0 +1,10 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+button{
+    background-color: rgb(29, 135, 177);
+    color: white;
+    padding: 10px 20px;
+    cursor: pointer;
+}

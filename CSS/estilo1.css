@@ -1,0 +1,91 @@
+.Menu {display:block;
+    border: 0.1x solid purple;
+    background-color: paleturquoise;
+    padding: 0,01%;
+}
+
+
+
+body {
+    background-image: url('../IMG/flor-1.2.png'); 
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+nav {
+    display: flex;
+    flex-direction: column;
+}
+
+
+nav .Menu {
+    background-color: #b0e0e6;
+    color: blue;
+    padding: 2px 5px;
+    border: 1px solid black;
+    text-decoration: underline;
+    font-size: 0.9em;
+}
+
+h4 {
+    color: red;
+    text-align: center;
+    margin-top: 25px;
+    margin-bottom: 25px;
+    font-size: 1.2em;
+}
+
+mark {
+    background-color: yellow;
+    color: black;
+    padding: 0 4px;
+}
+
+p, pre {
+    margin-left: 20px;
+}
+
+pre {
+    font-family: monospace;
+    font-size: 0.9em;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+.boton-amarillo, button {
+    background-color: yellow !important;
+    color: black;
+    border: 1px solid black;
+    padding: 2px 6px;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 0.9em;
+}
+
+.bloque-capitulo {
+    background-color: #6495ed;
+    border: 1px solid black;
+    padding: 12px 18px;
+    margin-top: 200px; 
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.caja-blanca {
+    background-color: white;
+    color: black;
+    border: 1px solid black;
+    padding: 2px 6px;
+    font-size: 0.85em;
+    display: inline-block;
+}
+
+
+.bloque-capitulo h2 {
+    color: black;
+    margin: 6px 0 0 0;
+    font-size: 1.2em;
+    font-weight: bold;
+}

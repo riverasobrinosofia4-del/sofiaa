@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Generador de IPs</title>
+        <link rel="stylesheet" href="../CSS/generadorIPs.css">
+        <script src="../JS/generadorIPs.js" defer></script>
+    <body>
+        <main class="contenedor">
+            <h1>Generador de direcciones IP</h1>
+            <p>simulado de una red doméstica IPv4.</p>
+
+            <section>
+                <h2>1. Generador de direcciones IP</h2>
+                <p>Red simulada: <strong>192.168.1.0/24</strong></p>
+
+                <button onclick="mostrarDireccionRed()">Mostrar dirección de red</button>
+                <button onclick="mostrarPuertaDeEnlace()">Mostrar puerta de enlace</button>
+                <button onclick="GenerarIpAleatoria()">Generar IP aleatoria</button>
+                <button onclick="mostrarBroadcast()">Mostrar broadcast</button>  
+                <button onclick="mostrarMascara()">Mostrar máscara de subred</button>  
+
+                <p id="ip">0.0.0.0</p>
+                <p id="resultado" aria-live="polite"></p>
+            </section>
+        </main>
+    </body>
+</html>
